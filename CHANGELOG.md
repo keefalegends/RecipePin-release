@@ -2,6 +2,29 @@
 
 All notable changes to **RecipePin** will be documented in this file.
 
+## [0.4.1] - 2026-12-16
+
+### Improved
+- Direct hover pinning on **Stonecutter** 4×3 recipe grid options without needing to click into the result slot first, plus `RecipeAccess.stonecutterRecipes()` lookup & JSON restore support.
+- Added support for **Recipe Book multi-variant overlay popups** (`OverlayRecipeComponent`).
+- Prioritized `SMELTING` recipes when pinning inside **Furnace / Blast Furnace / Smoker** screens, with a direct `input -> result` slot fallback for unlocked-late recipes.
+- Added direct **Smithing Table** result-slot pinning (reads Template + Base + Addition slots directly).
+
+## [0.4.0] - 2026-12-16
+
+### Added
+- Asynchronous in-game GitHub Releases update notifier with clickable `[Download]` chat link.
+
+## [0.3.0] - 2026-12-16
+
+### Added
+- Mouse-scroll quantity multiplier (`x1`–`x64`) when hovering pinned HUD capsules, complete with gold `xN` badge, subtle click sound, and per-world JSON persistence.
+
+## [0.2.0] - 2026-12-16
+
+### Added
+- Support for **Furnace / Blast Furnace / Smoker** (main ingredient only, fuel omitted), **Smithing**, and **Stonecutter** recipe types, plus station labels in HUD tooltips.
+
 ## [0.1.0] - 2026-12-16
 
 ### Added
