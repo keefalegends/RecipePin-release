@@ -1,0 +1,2 @@
+# Release binaries should be uploaded to GitHub Releases, not committed to Git
+*.jar
