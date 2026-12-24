@@ -2,6 +2,13 @@
 
 All notable changes to **RecipePin** will be documented in this file.
 
+## [0.6.1] - 2026-12-24
+
+### Added
+- **HUD Vertical Offset** slider (`4px`–`240px`) in the Config Screen to adjust vertical height along any screen edge just like HUD Scale.
+- ModMenu author credit (`keefalegends`) and `custom.modmenu` metadata (`update_checker` + GitHub Releases link).
+- Upgraded public release `README.md` with badges, controls table, and bug report links.
+
 ## [0.6.0] - 2026-12-24
 
 ### Added
