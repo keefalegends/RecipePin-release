@@ -2,6 +2,18 @@
 
 All notable changes to **RecipePin** will be documented in this file.
 
+## [0.6.0] - 2026-12-24
+
+### Added
+- **Toggle Pin HUD** keybind (default **`H`**, customizable in Controls) to hide/show the HUD during in-game exploration while keeping pinned recipes visible whenever Inventory or container screens are open.
+
+## [0.5.0] - 2026-12-24
+
+### Added
+- Native configuration screen (`RecipePinConfigScreen`) with optional **ModMenu** integration and `config/recipepin_config.json` persistence.
+- Configurable **HUD Position** (`Top Right`, `Top Left`, `Bottom Right`, `Bottom Left` with automatic left-side mirroring), **HUD Scale** (`0.75x`–`1.50x`), **Max Pinned Recipes** (`1`–`8`), **UI Sound Effects**, **Slide-In Animation**, and **Update Notifier** toggles.
+- **Report Bug / Issues** button in the config screen and `issues` contact link in `fabric.mod.json` pointing to GitHub Issues.
+
 ## [0.4.1] - 2026-12-16
 
 ### Improved
