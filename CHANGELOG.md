@@ -2,6 +2,12 @@
 
 All notable changes to **RecipePin** will be documented in this file.
 
+## [0.6.2] - 2026-12-25
+
+### Changed
+- Updated mod icon in ModMenu to the new 3×3 grid & pushpin logo (`256×256`).
+- Updated ModMenu description in `fabric.mod.json` to clearly summarize crafting, smelting, smithing, and stonecutting tracking.
+
 ## [0.6.1] - 2026-12-24
 
 ### Added
