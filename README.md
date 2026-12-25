@@ -26,7 +26,11 @@ Check out the [**Changelog**](CHANGELOG.md) or grab the [**Latest Release**](htt
 ---
 
 ## Features
-<img width="627" height="442" alt="image" src="https://github.com/user-attachments/assets/5702e6aa-2344-46e5-be4e-988474739116" />
+
+<p align="center">
+  <img width="600" alt="RecipePin HUD Preview" src="https://github.com/user-attachments/assets/5702e6aa-2344-46e5-be4e-988474739116" />
+</p>
+
 - **Minimalist Pill HUD:** Clean, semi-transparent capsules with smooth slide-in animations that automatically mirror when placed on the left side of your screen.
 - **Multi-Workstation Support:**
   - **Crafting Table / Inventory** — supports shaped/shapeless recipes and Recipe Book multi-variant popups.
@@ -35,7 +39,11 @@ Check out the [**Changelog**](CHANGELOG.md) or grab the [**Latest Release**](htt
   - **Smithing Table** — hover the result slot with Template + Base + Addition placed to pin directly.
 - **Quantity Multiplier (`x1`–`x64`):** Hover over a pinned HUD capsule while in a container screen and scroll up/down to scale target quantities and required ingredients.
 - **Toggle Hide/Show HUD (`H`):** Hide or show the HUD during exploration without losing your pins—while keeping pins visible whenever Inventory or container screens are open.
-<img width="1559" height="1022" alt="image" src="https://github.com/user-attachments/assets/86a74938-d0ed-4286-9089-df652d0e6f6f" />
+
+<p align="center">
+  <img width="600" alt="RecipePin Settings Screen" src="https://github.com/user-attachments/assets/86a74938-d0ed-4286-9089-df652d0e6f6f" />
+</p>
+
 - **In-Game Config Screen (via ModMenu):**
   - Customize **HUD Position** (`Top Right`, `Top Left`, `Bottom Right`, `Bottom Left`)
   - Adjust **HUD Scale** (`0.75x`–`1.50x`) and **HUD Vertical Offset** (`4px`–`240px`)
